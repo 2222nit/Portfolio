@@ -12,19 +12,19 @@ export default function Resume() {
   return (
     <div
       id="resume"
-      className="min-h-screen bg-gray-900 text-white px-6 md:px-10 py-16 flex items-center"
+      className="min-h-screen bg-gray-900 text-white px-5 sm:px-8 md:px-12 lg:px-20 py-12 sm:py-16 flex items-center"
     >
-      <div className="w-full grid md:grid-cols-3 gap-10">
+      <div className="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
 
         {/* Skills */}
         <div className="flex flex-col justify-center">
-          <h3 className="mb-6 font-bold text-blue-200 text-4xl underline">
+          <h3 className="mb-6 font-bold text-blue-200 text-2xl sm:text-3xl md:text-4xl underline text-center md:text-left">
             TECH STACK
           </h3>
 
           {skills.map((skill, i) => (
             <div key={i} className="mb-4">
-              <p className="mb-1">{skill.name}</p>
+              <p className="mb-1 text-sm sm:text-base">{skill.name}</p>
               <div className="w-full h-2 bg-gray-700 rounded">
                 <div
                   style={{ width: skill.level }}
@@ -37,11 +37,11 @@ export default function Resume() {
 
         {/* Experience */}
         <div className="flex flex-col justify-center">
-          <h3 className="mb-6 font-bold text-blue-200 text-4xl underline">
+          <h3 className="mb-6 font-bold text-blue-200 text-2xl sm:text-3xl md:text-4xl underline text-center md:text-left">
             EXPERIENCE
           </h3>
 
-          <ul className="space-y-4 text-gray-300">
+          <ul className="space-y-4 text-gray-300 text-sm sm:text-base text-center md:text-left">
             <li>Frontend Developer - Freelance</li>
             <li>React Developer - Projects</li>
             <li>UI Developer - Personal Work</li>
@@ -50,11 +50,11 @@ export default function Resume() {
 
         {/* What I Do */}
         <div className="flex flex-col justify-center">
-          <h3 className="mb-6 font-bold text-blue-200 text-4xl underline">
+          <h3 className="mb-6 font-bold text-blue-200 text-2xl sm:text-3xl md:text-4xl underline text-center md:text-left">
             WHAT I DO
           </h3>
 
-          <ul className="space-y-2 text-gray-400">
+          <ul className="space-y-2 text-gray-400 text-sm sm:text-base text-center md:text-left">
             <li>Responsive Web Design</li>
             <li>Frontend Development</li>
             <li>API Integration</li>

@@ -1,8 +1,13 @@
 import React from "react";
-import { FaFacebook, FaLinkedin, FaGithub, FaTwitter, FaInstagram } from "react-icons/fa";
+import {
+  FaFacebook,
+  FaLinkedin,
+  FaGithub,
+  FaTwitter,
+  FaInstagram,
+} from "react-icons/fa";
 
 export default function Footer() {
-
   const socialLinks = [
     { icon: FaFacebook, link: "/" },
     { icon: FaLinkedin, link: "/" },
@@ -12,26 +17,36 @@ export default function Footer() {
   ];
 
   return (
-    <footer id="contact" className="bg-black text-white px-6 md:px-16 py-10">
-      
+    <footer
+      id="contact"
+      className="bg-black text-white px-5 sm:px-8 md:px-16 py-10"
+    >
       {/* Top Section */}
-      <div className="flex flex-col md:flex-row justify-between items-center gap-6 border-b border-gray-800 pb-6">
+      <div className="flex flex-col md:flex-row justify-between items-center gap-8 border-b border-gray-800 pb-6 text-center md:text-left">
         
         {/* Logo / Name */}
-        <h1 className="text-2xl font-bold text-blue-400">
+        <h1 className="text-xl sm:text-2xl font-bold text-blue-400">
           Nitish.dev
         </h1>
 
         {/* Navigation */}
-        <div className="flex gap-6 text-gray-400">
-          <a href="#" className="hover:text-blue-400 transition">Home</a>
-          <a href="#" className="hover:text-blue-400 transition">About</a>
-          <a href="#" className="hover:text-blue-400 transition">Projects</a>
-          <a href="#" className="hover:text-blue-400 transition">Contact</a>
+        <div className="flex flex-wrap justify-center md:justify-start gap-4 sm:gap-6 text-gray-400 text-sm sm:text-base">
+          <a href="#" className="hover:text-blue-400 transition">
+            Home
+          </a>
+          <a href="#" className="hover:text-blue-400 transition">
+            About
+          </a>
+          <a href="#" className="hover:text-blue-400 transition">
+            Projects
+          </a>
+          <a href="#" className="hover:text-blue-400 transition">
+            Contact
+          </a>
         </div>
 
         {/* Social Icons */}
-        <div className="flex gap-4 text-xl">
+        <div className="flex gap-4 text-lg sm:text-xl justify-center">
           {socialLinks.map((item, index) => {
             const Icon = item.icon;
             return (
@@ -48,10 +63,9 @@ export default function Footer() {
       </div>
 
       {/* Bottom Section */}
-      <div className="text-center text-gray-500 mt-6 text-sm">
+      <div className="text-center text-gray-500 mt-6 text-xs sm:text-sm">
         © {new Date().getFullYear()} Nitish. All rights reserved.
       </div>
-
     </footer>
   );
 }

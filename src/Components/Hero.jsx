@@ -1,6 +1,6 @@
 import React from "react";
 import bg from "../Images/bg.png";
-import { FaFacebook, FaLinkedin, FaWhatsapp, FaTwitter, FaInstagram } from "react-icons/fa";
+import { FaFacebook, FaLinkedin, FaWhatsapp, FaInstagram } from "react-icons/fa";
 
 export default function Hero() {
 
@@ -8,7 +8,6 @@ export default function Hero() {
     { icon: <FaFacebook />, link: "https://www.facebook.com/share/178zt2MwVs/" },
     { icon: <FaLinkedin />, link: "www.linkedin.com/in/nitish-kamboj-b649b93a9" },
     { icon: <FaWhatsapp />, link: "https://wa.me/918396066743" },
-    { icon: <FaTwitter />, link: "/" },
     { icon: <FaInstagram />, link: "https://www.instagram.com/nitish_kamboz_dattana?igsh=OWNraWN3YWtrNGhx" },
   ];
 
@@ -20,7 +19,7 @@ export default function Hero() {
       <div className="absolute text-white top-1/2 left-10 -translate-y-1/2">
         <h1 className="text-5xl md:text-7xl font-semibold">Nitish</h1>
         <h2 className="text-2xl md:text-4xl font-bold tracking-wider">
-          Web Developer
+          React-Developer
         </h2>
 
         <div className="pt-10 flex gap-6">
